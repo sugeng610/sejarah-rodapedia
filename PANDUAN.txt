@@ -1,0 +1,13 @@
+PANDUAN SEJARAH.RODAPEDIA.COM
+
+A. GITHUB: repository baru sejarah-rodapedia > upload SEMUA ISI folder ini > Commit.
+B. CLOUDFLARE: beri izin repository baru, Create application > GitHub.
+   Build command: node build.mjs | Deploy command: npx wrangler deploy | matikan Preview builds.
+   Domains > Add Domain > rodapedia.com > subdomain: sejarah
+C. MAKE: cukup SATU scenario untuk tiga situs.
+   - Sheet: tambah kolom "Situs" (isi: blog / adumekanik / sejarah) dan "Fakta" (boleh kosong).
+   - Gemini: ganti isi Text dengan PROMPT-GABUNGAN.txt, klik kolom Sheet untuk tanda [..].
+   - GitHub URL:
+     /repos/sugeng610/{{Situs}}-rodapedia/contents/artikel/(nama file seperti sekarang)
+     {{Situs}} diklik dari kotak pertama.
+D. GOOGLE Search Console: tambahkan https://sejarah.rodapedia.com > sitemap.xml
